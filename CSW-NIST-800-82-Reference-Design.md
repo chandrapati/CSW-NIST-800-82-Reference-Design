@@ -378,10 +378,10 @@ Per incident, retain on the IT side:
 
 ## Related Frameworks in This Repository
 
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — the control catalogue underlying 800-82
-- [NERC CIP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NERC-CIP/CSW-NERC-CIP-Technical-Runbook.md) — for North American Bulk Electric System operators
-- [TSA Pipeline](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/TSA-Pipeline/CSW-TSA-Pipeline-Technical-Runbook.md) — for US pipeline operators
-- [IEC 62443](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/IEC-62443/CSW-IEC-62443-Technical-Runbook.md) — adjacent OT cybersecurity standard
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — the control catalogue underlying 800-82
+- [NERC CIP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NERC-CIP/CSW-NERC-CIP-Reference-Design.md) — for North American Bulk Electric System operators
+- [TSA Pipeline](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/TSA-Pipeline/CSW-TSA-Pipeline-Reference-Design.md) — for US pipeline operators
+- [IEC 62443](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/IEC-62443/CSW-IEC62443-Reference-Design.md) — adjacent OT cybersecurity standard
 
 
 - [UK NCSC CAF v3.2](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/UK-NCSC-CAF/caf-mapping.md) — OT-adjacent IT segmentation is the reuse path for CAF B5.
@@ -400,4 +400,4 @@ Per incident, retain on the IT side:
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
